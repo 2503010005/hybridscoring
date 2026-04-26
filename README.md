@@ -18,5 +18,3 @@
    ```
 8. Uji Model
    aktifkan main.py dan test01.py
-    
-untuk training model menggunakan train_cnn_final_v2.py
