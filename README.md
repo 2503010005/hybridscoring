@@ -2,7 +2,7 @@
 1. Siapkan Environment project
    Project menggunakan python versi 10 dikarenakan modul external utama paling stabli jika menggunakan versi 10
    ```bash
-   python -m venv venv
+   python -m venv venv10
    ```
 3. Aktifkan Enviroment
    ```bash
